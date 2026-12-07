@@ -3,7 +3,7 @@
 </div>
 
 ## About me
-I’m a Game Developer passionate about creating playable experiences with Unity and C#. I have developed several projects, including MFTP: The Game, a promotional arcade game for a restaurant reaching 1,400+ views and 700 plays within 10 day on itch.io. I enjoy teamwork, problem-solving, and delivering full-cycle game development projects.
+I’m a Game Developer passionate about creating playable experiences with Unity and C#. I have developed several projects, including MFTP: The Game, a promotional arcade game for a restaurant reaching 21,000+ views and 11,000 plays on itch.io. I enjoy teamwork, problem-solving, and delivering full-cycle game development projects.
 <br>
 
 ## 🛠 Technologies & Tools  

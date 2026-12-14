@@ -8,7 +8,7 @@
   &nbsp;·&nbsp; <a href="https://truesoul.itch.io/"><b>itch.io</b></a>
 </p>
 
-I'm a software developer from Spain, living in Stockholm. I work mostly with **C#, Java and SQL**, and I've built a desktop app that talks to its own server, a 3D navigation system and several browser games.
+I'm a software developer from Spain, living in Stockholm. I work mostly with **C#, Java and SQL**, and I've built a desktop app that talks to its own server, a 3D map that finds routes inside buildings, and several browser games.
 
 **I'm looking for a job as a developer.**
 
@@ -37,7 +37,7 @@ I'm a software developer from Spain, living in Stockholm. I work mostly with **C
     </td>
     <td width="50%" valign="top">
       <img src="images/navigation.png" alt="3D floor plan of a building">
-      <h3>Interactive navigation system</h3>
+      <h3>Interactive map</h3>
       <p>A 3D map that shows the best route through a building with several floors. Made during my internship at Button Technology, from concept to deployment.</p>
       <p><code>C#</code> <code>Unity</code> <code>NavMesh</code></p>
     </td>
@@ -51,7 +51,7 @@ I'm a software developer from Spain, living in Stockholm. I work mostly with **C
     <td width="50%" valign="top">
       <img src="images/mftp-the-game.png" alt="Cover of MFTP The Game">
       <h3>MFTP The Game</h3>
-      <p>A promotional game for Meatballs for the People, a restaurant in Stockholm. Catch the food and dodge the cutlery. <b>21,000+ views and 11,000 plays.</b></p>
+      <p>A promotional game for Meatballs for the People, a restaurant in Stockholm. Catch the food and dodge the cutlery. <b>21,000+ views and 10,000+ plays.</b></p>
       <p><code>C#</code> <code>Unity</code></p>
       <p><a href="https://truesoul.itch.io/mftp-the-game"><b>Play</b></a> &nbsp;·&nbsp; <a href="https://github.com/josep-wanseth/MFTP-the-Game">Code</a></p>
     </td>

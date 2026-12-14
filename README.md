@@ -53,7 +53,7 @@ I'm a software developer from Spain, living in Stockholm. I work mostly with **C
       <h3>MFTP The Game</h3>
       <p>A promotional game for Meatballs for the People, a restaurant in Stockholm. Catch the food and dodge the cutlery. <b>21,000+ views and 11,000 plays.</b></p>
       <p><code>C#</code> <code>Unity</code></p>
-      <p><a href="https://truesoul.itch.io/mftp-the-game"><b>Play</b></a> &nbsp;·&nbsp; <a href="https://github.com/Jose-Gaston/MFTP-the-Game">Code</a></p>
+      <p><a href="https://truesoul.itch.io/mftp-the-game"><b>Play</b></a> &nbsp;·&nbsp; <a href="https://github.com/josep-wanseth/MFTP-the-Game">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="images/png-pony-not-genuine.png" alt="Cover of PNG: Pony Not Genuine">
@@ -88,7 +88,7 @@ I'm a software developer from Spain, living in Stockholm. I work mostly with **C
       <h4>Crunch Wrap Supreme</h4>
       <p>Escape-room puzzle made in a week, in a team of three.</p>
       <p><code>GameMaker</code></p>
-      <p><a href="https://poltergeisha3.itch.io/crunch-wrap-supreme-final-final-v183"><b>Play</b></a> &nbsp;·&nbsp; <a href="https://github.com/Jose-Gaston/Winter-Tavern-GameJam">Code</a></p>
+      <p><a href="https://poltergeisha3.itch.io/crunch-wrap-supreme-final-final-v183"><b>Play</b></a> &nbsp;·&nbsp; <a href="https://github.com/josep-wanseth/Winter-Tavern-GameJam">Code</a></p>
     </td>
   </tr>
 </table>

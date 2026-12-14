@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://josepwanseth.portfoliobox.net/"><b>Portfolio</b></a>
+  <a href="https://josep-wanseth.github.io/"><b>Portfolio</b></a>
   &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jose-maria-wanseth-rodriguez/"><b>LinkedIn</b></a>
   &nbsp;·&nbsp; <a href="https://truesoul.itch.io/"><b>itch.io</b></a>
 </p>
